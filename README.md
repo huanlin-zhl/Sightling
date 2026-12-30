@@ -6,4 +6,6 @@
 
 项目刚起步，这些功能还没有实现。
 
+[技术路线与整体方案](docs/architecture.md)
+
 许可证：[MITNC-1.0](LICENSE)
